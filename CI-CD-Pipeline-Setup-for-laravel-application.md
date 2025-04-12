@@ -22,7 +22,7 @@ Given that this was my first experience implementing CI/CD for a Laravel applica
 ### Steps Taken:
 1. **CI/CD Pipeline Setup with GitHub Actions**:
     - I configured a **GitHub Actions workflow** to trigger on every code push to the main branch. This workflow included multiple stages such as code checkout, dependency installation, testing, and deployment.
-    - After the build was successful, the pipeline deployed the Laravel application automatically to an AWS EC2 instance, eliminating the need for manual `git pull` executions.
+    - After the build was successful, the pipeline deployed the Laravel application automatically to the hosting, eliminating the need for manual `git pull` executions.
 
 2. **Application Release Creation**:
     - Each deployment was tagged with a new release version. This allowed the client to track each version of the application deployed in production. The versioning was automated as part of the CI/CD pipeline, providing clear visibility on the status of each deployment.
